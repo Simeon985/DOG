@@ -18,6 +18,7 @@ The robot is able to recognize a specific person, detect when a ball is thrown, 
 A strong emphasis is placed on **social interaction**, where the robot communicates emotional states using two 8×8 LED matrix “eyes”.
 
 This project is also used to explore how humans perceive emotions on low-resolution robotic displays.
+<img src="./images/ROBIN(2).png" width=318 height=450/>
 
 ---
 
