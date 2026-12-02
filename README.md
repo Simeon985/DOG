@@ -19,6 +19,8 @@ A strong emphasis is placed on **social interaction**, where the robot communica
 
 This project is also used to explore how humans perceive emotions on low-resolution robotic displays.
 [Checkout an experimental demonstration on Youtube](https://www.youtube.com/watch?v=9YXhgsJOhTo)
+
+
 <img src="./images/ROBIN(2).png" width=318 height=450/>
 
 ---
