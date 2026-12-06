@@ -1,6 +1,6 @@
 # Social Dog Robot
 
-An experimental autonomous social robot that recognizes a person, plays fetch, and expresses emotions using LED eyes.
+An experimental autonomous social robot that recognizes a person, plays fetch, and expresses emotions using LED eyes. It is part of a bachelorproject at UGent.
 
 <img src="./images/IMG_20260319_111907.jpg" width=300 height=300/> <img src="./images/lekiwi-DOG.png" width=300 height=300/>
 
@@ -86,4 +86,3 @@ This robot serves as a platform to investigate:
 - Emotional recognizability on low-resolution displays
 - User response timing to robot emotions
 - Perceived intelligence and engagement during interaction
-# DOG_VOP_CLONE
